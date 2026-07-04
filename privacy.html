@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Velum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #0E0E12;
+      --card-bg: rgba(26, 26, 34, 0.65);
+      --border-color: rgba(168, 159, 200, 0.2);
+      --text-main: #F0EEF5;
+      --text-muted: #8A889E;
+      --accent: #A89FC8;
+      --accent-glow: rgba(168, 159, 200, 0.15);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.7;
+      padding: 3rem 1.5rem;
+      background-image: radial-gradient(circle at 50% 10%, rgba(168, 159, 200, 0.08) 0%, transparent 60%);
+    }
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--border-color);
+      border-radius: 24px;
+      padding: 3.5rem 3rem;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+    .back-btn {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 2rem;
+      transition: opacity 0.2s;
+    }
+    .back-btn:hover { opacity: 0.8; }
+    h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 400;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(180deg, #FFFFFF 0%, #C8C4DA 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .meta { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 2.5rem; border-bottom: 1px solid rgba(255, 255, 255, 0.08); padding-bottom: 1.5rem; }
+    h2 { font-family: 'Outfit', sans-serif; font-size: 1.5rem; font-weight: 500; color: #FFFFFF; margin: 2rem 0 1rem 0; }
+    h3 { font-size: 1.15rem; font-weight: 500; color: var(--accent); margin: 1.5rem 0 0.5rem 0; }
+    p, ul { color: #C8C6D4; margin-bottom: 1.2rem; font-size: 1rem; }
+    ul { padding-left: 1.5rem; }
+    li { margin-bottom: 0.5rem; }
+    table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; background: rgba(0,0,0,0.2); border-radius: 12px; overflow: hidden; }
+    th, td { padding: 1rem; text-align: left; border-bottom: 1px solid rgba(255, 255, 255, 0.08); font-size: 0.95rem; }
+    th { background: rgba(168, 159, 200, 0.1); color: var(--accent); font-weight: 500; }
+    a { color: var(--accent); }
+    @media (max-width: 600px) { .container { padding: 2rem 1.5rem; } h1 { font-size: 2rem; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="index.html" class="back-btn">&larr; Back to Velum Home</a>
+    <h1>Privacy Policy</h1>
+    <div class="meta">Effective Date: July 4, 2026 &nbsp;&bull;&nbsp; Last Updated: July 4, 2026</div>
+
+    <p>Welcome to <strong>Velum</strong> ("we," "our," or "us"). We respect your privacy and are committed to protecting your personal data. This Privacy Policy explains what information we collect, how we use it, who we share it with, and your rights regarding your personal information when you use the Velum mobile application (the "App").</p>
+
+    <h2>1. Information We Collect</h2>
+    <p>When you use Velum, we collect and process the following categories of information:</p>
+
+    <h3>A. Authentication & Account Information</h3>
+    <ul>
+      <li><strong>Account Identifiers:</strong> When you sign in using <strong>Google Sign-In</strong> or <strong>Sign in with Apple</strong>, we receive your basic profile information, including your email address, display name, and profile picture URL via <strong>Firebase Authentication</strong>.</li>
+      <li><strong>User ID:</strong> We generate a unique, anonymized user identifier (UID) to associate your data with your account.</li>
+    </ul>
+
+    <h3>B. App Usage & Mindfulness Progress Data</h3>
+    <p>To synchronize your mindfulness journey across devices, we store the following data securely in <strong>Google Cloud Firestore</strong>:</p>
+    <ul>
+      <li>Focus timer session durations and completion timestamps.</li>
+      <li>Current and longest focus streaks.</li>
+      <li>Daily breath bubble reset counts and timestamps.</li>
+      <li>Visual progression metrics (e.g., Earth formation status and meteorite destruction statistics).</li>
+      <li>Custom preferences (such as daily reminder schedules and sound settings).</li>
+    </ul>
+
+    <h3>C. Subscription & Transaction Data</h3>
+    <ul>
+      <li><strong>In-App Purchases:</strong> When you purchase a subscription to <strong>Velum Glow</strong>, all payments and transactions are processed directly by <strong>Apple App Store</strong> (iOS) or <strong>Google Play Store</strong> (Android). We never collect, see, or store your credit card numbers, billing addresses, or banking details.</li>
+      <li><strong>Subscription Management:</strong> We use <strong>RevenueCat</strong> to manage subscription entitlements, validate store receipts, and synchronize your active subscription status (e.g., Spark vs. Glow) with your account.</li>
+    </ul>
+
+    <h3>D. Analytics & Performance Data</h3>
+    <p>We use <strong>Google Analytics for Firebase</strong> to collect anonymized telemetry data, such as app launch frequency, screen navigation paths, subscription conversion rates, and crash diagnostics. We utilize Firebase Analytics App Instance IDs to attribute anonymous store transaction events to general marketing and conversion metrics.</p>
+
+    <h2>2. How We Use Your Information</h2>
+    <p>We use the collected information for the following specific purposes:</p>
+    <ul>
+      <li><strong>Providing Core App Functionality:</strong> Enabling focus timers, streak tracking, breath bubble exercises, and cross-device data synchronization.</li>
+      <li><strong>Managing Subscriptions:</strong> Verifying your active plan tier (Spark or Glow) and unlocking premium features such as unlimited daily bubble resets, full 25-minute Earth formation timers, and ambient sound libraries.</li>
+      <li><strong>Local Notifications:</strong> Scheduling reminders on your local device when explicitly enabled in your preferences.</li>
+      <li><strong>App Optimization:</strong> Analyzing usage patterns to fix bugs, enhance UI/UX aesthetics, and optimize cloud database read/write efficiency.</li>
+    </ul>
+
+    <h2>3. How We Share Your Information</h2>
+    <p>We do not sell, rent, or trade your personal data to advertisers or third parties. We only share data with trusted cloud processors essential to operating Velum:</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Service / Partner</th>
+          <th>Purpose</th>
+          <th>Privacy Policy Link</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Google Firebase / Cloud</strong></td>
+          <td>Authentication, Cloud Firestore database storage, and Google Analytics</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank">Google Privacy Policy</a></td>
+        </tr>
+        <tr>
+          <td><strong>RevenueCat</strong></td>
+          <td>In-app purchase receipt validation and subscription management</td>
+          <td><a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat Privacy Policy</a></td>
+        </tr>
+        <tr>
+          <td><strong>Apple App Store</strong></td>
+          <td>In-app purchase payment processing and Apple ID authentication</td>
+          <td><a href="https://www.apple.com/legal/privacy/" target="_blank">Apple Privacy Policy</a></td>
+        </tr>
+        <tr>
+          <td><strong>Google Play Store</strong></td>
+          <td>In-app purchase payment processing and Google Sign-In</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank">Google Play Privacy</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>4. Data Security & Storage</h2>
+    <ul>
+      <li><strong>Encryption:</strong> All communication between the Velum app and our cloud servers is encrypted in transit using industry-standard SSL/TLS protocols.</li>
+      <li><strong>Storage Location:</strong> User progress data is stored on Google Cloud Firestore servers with strict Firebase Security Rules that ensure only authenticated users can read or write their own documents.</li>
+    </ul>
+
+    <h2>5. Your Rights & In-App Account Deletion</h2>
+    <p>We believe you should have complete control over your data. In compliance with <strong>Apple App Store Review Guidelines (5.1.1v)</strong> and <strong>Google Play Data Safety requirements</strong>, you can permanently delete your account and all associated data directly inside the app at any time:</p>
+    <ol style="padding-left: 1.5rem; color: #C8C6D4; margin-bottom: 1.2rem;">
+      <li>Open <strong>Velum</strong> and navigate to the <strong>Profile (You)</strong> screen.</li>
+      <li>Scroll to the bottom and tap <strong>Delete Account</strong>.</li>
+      <li>Confirm permanent deletion when prompted.</li>
+    </ol>
+    <p><strong>What happens upon deletion?</strong> Your user document in Cloud Firestore is immediately and permanently erased, local cache is cleared, RevenueCat subscriber session is unlinked, and Firebase Authentication account credentials are permanently removed from our servers.</p>
+    <p><em>Note: Deleting your Velum account does not automatically cancel an active auto-renewing subscription with Apple or Google. You must manage auto-renewals in your device's App Store or Google Play account settings.</em></p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Velum is designed for general audiences seeking mindfulness and productivity. We do not knowingly collect personal information from children under the age of 13. If we discover that an individual under 13 has provided us with personal data, we will take immediate steps to delete such information.</p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>We may update our Privacy Policy from time to time. When we make material changes, we will update the "Last Updated" date at the top of this document and notify users through in-app notices where appropriate.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us at:</p>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:kailashrjprht@gmail.com">kailashrjprht@gmail.com</a></li>
+      <li><strong>Developer Name:</strong> Velum Team / SoftRift</li>
+    </ul>
+  </div>
+</body>
+</html>
